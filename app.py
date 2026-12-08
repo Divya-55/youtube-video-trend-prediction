@@ -34,7 +34,7 @@ model, scaler, tokenizer = load_assets()
 # YouTube API setup
 # =========================
 
-API_KEY = "AIzaSyDsliVUaaUVgM2jLyHPvBoGpJoT6VbMRfU"
+API_KEY = "API KEY"
 
 
 # =========================
