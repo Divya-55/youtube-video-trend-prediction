@@ -79,8 +79,3 @@ A Streamlit application is developed to predict the trending status of a YouTube
    streamlit run app.py
    ```
 
-
-
-- [LinkedIn](https://linkedin.com/in/angirekuladivya)
-- [GitHub](https://github.com/Divya-55)
-- [Hugging Face](https://huggingface.co/divya55)
