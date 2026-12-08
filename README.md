@@ -51,31 +51,3 @@ A Streamlit application is developed to predict the trending status of a YouTube
 ### Not Trending Prediction
 ![Not Trending Prediction](img2.png)
 
-## How to Run the Project
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/Divya-55/youtube-video-trending-prediction-using-bert.git
-   ```
-
-2. Navigate to the project folder:
-
-   ```bash
-   cd youtube-video-trending-prediction-using-bert
-   ```
-
-3. Install the required dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. Configure your YouTube Data API key securely using Streamlit secrets.
-
-5. Run the Streamlit application:
-
-   ```bash
-   streamlit run app.py
-   ```
-
